@@ -3,13 +3,11 @@ Genomic Sequence Variant Analysis using MongoDB GridFS and Apache Spark
 GENOMIC SEQUENCE VARIANT ANALYSIS ARCHITECTURE
 
 1. Project Overview
-
 The Genomic Sequence Variant Analysis Architecture is an educational Big Data Analytics project that demonstrates the management and distributed processing of large genomic sequence files using MongoDB GridFS and Apache Spark.
 
 The project illustrates how large genomic datasets can be stored, how metadata can be organised, and how chromosome-based processing can be distributed across multiple Spark executors.
 
 2. Project Objectives
-
 - Demonstrate large genomic file storage using MongoDB GridFS.
 - Understand distributed data processing using Apache Spark.
 - Demonstrate chromosome-based data partitioning.
@@ -17,7 +15,6 @@ The project illustrates how large genomic datasets can be stored, how metadata c
 - Understand the application of Big Data technologies in genomic analysis.
 
 3. Technologies Used
-
 - Python
 - MongoDB
 - MongoDB GridFS
@@ -35,7 +32,6 @@ The project illustrates how large genomic datasets can be stored, how metadata c
 
 5. Implementation and Working
 The Python program demonstrates:
-
 - Genomic sample information.
 - BAM file details and reference genome information.
 - GridFS chunk-size calculation.
@@ -95,14 +91,7 @@ README.md| Project documentation
 - Big Data Analytics education.
 - Distributed computing demonstrations.
 
-9. Future Enhancements
-- Implement actual MongoDB database connectivity.
-- Integrate real GridFS file uploads and downloads.
-- Connect Apache Spark for distributed processing.
-- Integrate validated genomic variant-calling tools.
-- Improve data security and access control.
 
-10. Conclusion
-This project demonstrates the concepts of large-scale genomic data storage and distributed processing using MongoDB GridFS and Apache Spark. It provides an educational understanding of how Big Data technologies can be applied to genomic data management and analysis.
+
 
 
